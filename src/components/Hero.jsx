@@ -1,4 +1,3 @@
-
 import { FadeIn } from './FadeIn';
 import { GeohLogo } from './LogoGEOH';
 
@@ -20,7 +19,7 @@ const PILLARS = [
 export const Hero = () => {
   return (
     <section
-      className="relative flex min-h-[620px] overflow-hidden border-b border-[#767980]/20 bg-[#151617] lg:min-h-[580px]"
+      className="relative flex overflow-hidden border-b border-[#767980]/20 bg-[#151617]"
     >
       {/* DESTELLO TERRACOTA */}
       <div
@@ -39,13 +38,11 @@ export const Hero = () => {
         aria-hidden="true"
       />
 
-      <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-8 px-6 py-12 lg:grid-cols-12 lg:gap-10 lg:py-12">
+      <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-8 px-6 pt-6 pb-12 lg:grid-cols-12 lg:gap-10 lg:pt-20 lg:pb-26">
 
         {/* CONTENIDO PRINCIPAL */}
         <div className="flex flex-col justify-center lg:col-span-7">
           <FadeIn>
-
-            
 
             {/* TÍTULO */}
             <h1

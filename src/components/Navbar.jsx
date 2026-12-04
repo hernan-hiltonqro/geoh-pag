@@ -22,7 +22,7 @@ export const Navbar = () => {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-white border-b border-[#767980]/20">
-      <div className="w-full px-6 lg:px-14 h-24 lg:h-28 flex items-center justify-between">
+      <div className="w-full px-6 lg:px-14 h-24 lg:h-35 flex items-center justify-between">
         
         {/* LOGOTIPO EN IMAGEN */}
         <Link
@@ -32,9 +32,9 @@ export const Navbar = () => {
           aria-label="GEOH - Gestión Estratégica y Operación Hotelera"
         >
           <img
-  src="/logo-geoh-navbar.webp"
+  src="/logo-geoh-navbar.png"
   alt="GEOH - Gestión Estratégica y Operación Hotelera"
-  className="h-14 sm:h-16 lg:h-20 w-auto object-contain mix-blend-multiply"
+  className="h-24 sm:h-16 lg:h-30 w-auto object-contain mix-blend-multiply"
 />
         </Link>
 
